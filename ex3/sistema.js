@@ -1,0 +1,6 @@
+console.log(`
+    Inicializando sistema...
+    Carregando módulos...
+    Sistema pronto para uso.
+
+    `)
